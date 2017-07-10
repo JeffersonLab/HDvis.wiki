@@ -14,6 +14,16 @@ Then install node.js
 nvm install node
 ```
 
+# yarn
+
+Yarn is a alternative to npm node.js package manager. One could have a fun googling "yarn vs npm". It has [a good documentation here](https://yarnpkg.com/en/docs/install). 
+
+For Ubuntu:
+
+```
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+```
 
 
 [1]: https://github.com/creationix/nvm.git
