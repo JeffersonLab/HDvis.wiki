@@ -6,9 +6,12 @@ HDvis uses node.js stack (webpack, bower and others) but first one needs to inst
 The [Node Version Manager GitHub page](https://github.com/creationix/nvm) [![Build Status](https://travis-ci.org/creationix/nvm.svg?branch=master)][3] [![nvm version](https://img.shields.io/badge/version-v0.33.2-yellow.svg)]
 
 ```bash
-> curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash
+```
+Then install node.js
 
-> nvm install node
+```bash
+nvm install node
 ```
 
 
